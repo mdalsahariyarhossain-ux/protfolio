@@ -96,7 +96,9 @@
   </section>
 
   <dialog id="cvdlg" aria-labelledby="dtitle">
-    <div class="dhead"><button class="x" type="button" id="dclose" aria-label="Close">&times;</button></div>
+    <div class="dhead">
+      <button class="x" type="button" id="dclose" aria-label="Close">&times;</button>
+    </div>
     <div class="choices">
       <button class="choice" type="button" id="optView">
         <svg viewBox="0 0 24 24">
@@ -118,6 +120,7 @@
         <button class="btn primary" type="button" id="vdl">Download CV</button>
       </div>
       <div class="vscroll">
+        <iframe id="cvframe" title="Curriculum vitae"></iframe>
         <p class="vnote">If the CV does not show on your phone, <a id="cvopen" target="_blank"
             rel="noopener noreferrer">open it in a new tab</a>.</p>
       </div>
