@@ -144,7 +144,7 @@ const DATA = {
   /* ---------- CV file ----------
      Put your new CV PDF in the assets folder and change the file name here. */
   cv: {
-    file: "assets/Md_Al_Sahariyar_Hossain_CV.pdf",
-    downloadName: "Md_Al_Sahariyar_Hossain_CV.pdf",
+    file: "assets/MD AL SAHARIYAR HOSSAIN_CV.pdf",
+    downloadName: "MD AL SAHARIYAR HOSSAIN_CV.pdf",
   },
 };
